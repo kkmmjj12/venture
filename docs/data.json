@@ -1,5 +1,5 @@
 {
-  "updated": "2026.11.30 05:55 UTC",
+  "updated": "2026.12.01 14:00 UTC",
   "total": 15,
   "contests": [
     {
@@ -9,16 +9,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112589",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "(4주) 신춘문예 작가님에게 글쓰기를 배워보세요! 참여자 모집 중SPECIAL",
-      "organization": "작필(作筆)",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112398",
       "deadline": null,
       "days_left": null
     },
@@ -43,12 +33,12 @@
       "days_left": null
     },
     {
-      "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상SPECIALIDEA",
-      "organization": "매경미디어",
-      "category": "AI/머신러닝",
+      "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)SPECIAL",
+      "organization": "(주)미미월드",
+      "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112073",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112034",
       "deadline": null,
       "days_left": null
     },
@@ -89,6 +79,16 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=111812",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "제5회 청소년창작영상제 숏폼 공모전SPECIAL",
+      "organization": "미래엔",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=111331",
       "deadline": null,
       "days_left": null
     },
@@ -143,12 +143,12 @@
       "days_left": null
     },
     {
-      "title": "2026년 청년 모두를 위한 재무상담 우수사례 수기 공모전신규",
-      "organization": "서민금융진흥원",
+      "title": "GSEA Korea 2027 학생 창업가 국제대회 참가자 모집신규",
+      "organization": "EO Korea",
       "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112630",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112672",
       "deadline": null,
       "days_left": null
     }
