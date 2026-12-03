@@ -1,14 +1,24 @@
 {
-  "updated": "2026.12.02 19:54 UTC",
+  "updated": "2026.12.03 23:30 UTC",
   "total": 15,
   "contests": [
     {
-      "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집신규SPECIAL",
-      "organization": "아이들과미래재단",
+      "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집SPECIAL",
+      "organization": "청소년그루터기재단",
       "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112688",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전SPECIAL",
+      "organization": "한국벤처투자",
+      "category": "AI/머신러닝",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112682",
       "deadline": null,
       "days_left": null
     },
@@ -73,16 +83,6 @@
       "days_left": null
     },
     {
-      "title": "제1회 중앙일보 어린이 미술대회SPECIAL",
-      "organization": "중앙일보",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=111838",
-      "deadline": null,
-      "days_left": null
-    },
-    {
       "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!SPECIAL",
       "organization": "교정의 신",
       "category": "AI/머신러닝",
@@ -143,12 +143,12 @@
       "days_left": null
     },
     {
-      "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전신규",
-      "organization": "개똥이네 놀이터",
+      "title": "제2회 달리 그림책&동화책 공모전신규",
+      "organization": "달리출판사",
       "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112687",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112724",
       "deadline": null,
       "days_left": null
     }
