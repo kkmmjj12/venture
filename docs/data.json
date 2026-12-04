@@ -1,7 +1,17 @@
 {
-  "updated": "2026.12.03 23:30 UTC",
+  "updated": "2026.12.04 12:46 UTC",
   "total": 15,
   "contests": [
+    {
+      "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전신규SPECIAL",
+      "organization": "경상북도",
+      "category": "AI/머신러닝",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112732",
+      "deadline": null,
+      "days_left": null
+    },
     {
       "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집SPECIAL",
       "organization": "청소년그루터기재단",
@@ -139,16 +149,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109966",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "제2회 달리 그림책&동화책 공모전신규",
-      "organization": "달리출판사",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112724",
       "deadline": null,
       "days_left": null
     }
