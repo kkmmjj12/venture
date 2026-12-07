@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.06 05:36 UTC",
+  "updated": "2026.12.07 05:57 UTC",
   "total": 15,
   "contests": [
     {
@@ -39,16 +39,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112589",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "2027 Sunny Scholar 6기 모집 - Deep Dive into Social ProblemsSPECIAL",
-      "organization": "SK행복나눔재단",
-      "category": "게임/VR",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112374",
       "deadline": null,
       "days_left": null
     },
@@ -149,6 +139,16 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109966",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "2027년 제12대 금천구 청소년의회 의원 모집신규",
+      "organization": "금천구",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112751",
       "deadline": null,
       "days_left": null
     }
