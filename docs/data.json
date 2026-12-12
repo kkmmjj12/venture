@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.11 13:28 UTC",
+  "updated": "2026.12.12 13:31 UTC",
   "total": 15,
   "contests": [
     {
@@ -133,22 +133,22 @@
       "days_left": null
     },
     {
-      "title": "[Jansport] Young Creator Crew신규",
-      "organization": "잔스포츠",
-      "category": "기타IT",
+      "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
+      "organization": "무신사스튜디오",
+      "category": "AI/머신러닝",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112846",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112853",
       "deadline": null,
       "days_left": null
     },
     {
-      "title": "[DICKIES] 디키즈 스타일 챌린저스(DICKIES STYLE CHALLENGERS) 모집신규",
-      "organization": "잔스포츠",
+      "title": "2027 부산 서구 SNS 서포터즈 모집",
+      "organization": "부산광역시 서구청",
       "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112845",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112852",
       "deadline": null,
       "days_left": null
     }
