@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.13 11:28 UTC",
+  "updated": "2026.12.14 12:13 UTC",
   "total": 15,
   "contests": [
     {
@@ -43,12 +43,22 @@
       "days_left": null
     },
     {
-      "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전SPECIALIDEA",
-      "organization": "(주)아캐인",
-      "category": "AI/머신러닝",
+      "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전SPECIAL",
+      "organization": "밝은성모안과의원",
+      "category": "UI/UX",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112343",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112262",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "제1회 ALONA 웹소설 공모전SPECIAL",
+      "organization": "알로나",
+      "category": "웹개발",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112240",
       "deadline": null,
       "days_left": null
     },
@@ -133,22 +143,12 @@
       "days_left": null
     },
     {
-      "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
-      "organization": "청년장애인 창업공유대학(12개 대학)",
+      "title": "제7회 고양무빙이미지페스티벌 서포터즈 모집신규",
+      "organization": "롱메트라지필름",
       "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112862",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
-      "organization": "무신사스튜디오",
-      "category": "AI/머신러닝",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112853",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112868",
       "deadline": null,
       "days_left": null
     }
