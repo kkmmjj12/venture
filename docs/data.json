@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.17 04:30 UTC",
+  "updated": "2026.12.18 03:47 UTC",
   "total": 15,
   "contests": [
     {
@@ -39,6 +39,16 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112589",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요SPECIAL",
+      "organization": "창업천재단 주식회사",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112588",
       "deadline": null,
       "days_left": null
     },
@@ -139,16 +149,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109966",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "2027 RE:SSO 스토리 공모전신규",
-      "organization": "RESSO",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112952",
       "deadline": null,
       "days_left": null
     }
