@@ -1,7 +1,17 @@
 {
-  "updated": "2026.12.20 03:29 UTC",
+  "updated": "2026.12.21 03:48 UTC",
   "total": 15,
   "contests": [
+    {
+      "title": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비신규SPECIAL",
+      "organization": "대교랭귀지스퀘어",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113010",
+      "deadline": null,
+      "days_left": null
+    },
     {
       "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!SPECIAL",
       "organization": "모두출판",
@@ -93,16 +103,6 @@
       "days_left": null
     },
     {
-      "title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARISSPECIAL",
-      "organization": "여성신문 / (사)여성문화네트워크",
-      "category": "게임/VR",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=111880",
-      "deadline": null,
-      "days_left": null
-    },
-    {
       "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!SPECIAL",
       "organization": "교정의 신",
       "category": "AI/머신러닝",
@@ -143,12 +143,12 @@
       "days_left": null
     },
     {
-      "title": "제14회 한옥디자인 국제 공모전SPECIAL",
-      "organization": "사단법인 한옥건축학회",
-      "category": "UI/UX",
+      "title": "키움증권 대학생 앰버서더 1기 모집신규",
+      "organization": "키움증권",
+      "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109966",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113015",
       "deadline": null,
       "days_left": null
     }
