@@ -1,9 +1,19 @@
 {
-  "updated": "2026.12.21 03:48 UTC",
+  "updated": "2026.12.22 05:22 UTC",
   "total": 15,
   "contests": [
     {
-      "title": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비신규SPECIAL",
+      "title": "대성 AI영상광고 공모전SPECIAL",
+      "organization": "대성쎌틱에너시스 × 대성히트에너시스",
+      "category": "AI/머신러닝",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113011",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비SPECIAL",
       "organization": "대교랭귀지스퀘어",
       "category": "기타IT",
       "source_site": "wevity",
@@ -139,16 +149,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109996",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "키움증권 대학생 앰버서더 1기 모집신규",
-      "organization": "키움증권",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113015",
       "deadline": null,
       "days_left": null
     }
