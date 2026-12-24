@@ -1,7 +1,17 @@
 {
-  "updated": "2026.12.23 04:38 UTC",
+  "updated": "2026.12.24 04:44 UTC",
   "total": 15,
   "contests": [
+    {
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전신규SPECIAL",
+      "organization": "(주)아캐인",
+      "category": "AI/머신러닝",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113058",
+      "deadline": null,
+      "days_left": null
+    },
     {
       "title": "대성 AI영상광고 공모전SPECIAL",
       "organization": "대성쎌틱에너시스 × 대성히트에너시스",
@@ -119,16 +129,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=111812",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "2026 제1회 KIBE 융합디자인 공모전SPECIAL",
-      "organization": "(사)한국녹색플랜연구원",
-      "category": "UI/UX",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=110826",
       "deadline": null,
       "days_left": null
     },
