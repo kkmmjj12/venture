@@ -1,9 +1,19 @@
 {
-  "updated": "2026.12.24 04:44 UTC",
+  "updated": "2026.12.25 04:27 UTC",
   "total": 15,
   "contests": [
     {
-      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전신규SPECIAL",
+      "title": "6주만에 책쓰기 프로젝트 60기 모집 (2027 신년 작가 모집)신규SPECIAL",
+      "organization": "글ego",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113089",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전SPECIAL",
       "organization": "(주)아캐인",
       "category": "AI/머신러닝",
       "source_site": "wevity",
@@ -119,16 +129,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=111899",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!SPECIAL",
-      "organization": "교정의 신",
-      "category": "AI/머신러닝",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=111812",
       "deadline": null,
       "days_left": null
     },
