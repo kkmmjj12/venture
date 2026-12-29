@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.28 04:34 UTC",
+  "updated": "2026.12.29 05:46 UTC",
   "total": 15,
   "contests": [
     {
@@ -49,16 +49,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112768",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집SPECIAL",
-      "organization": "청소년그루터기재단",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112688",
       "deadline": null,
       "days_left": null
     },
@@ -149,6 +139,16 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109996",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전신규",
+      "organization": "세계책나라축제위원회(남이섬)",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113134",
       "deadline": null,
       "days_left": null
     }
