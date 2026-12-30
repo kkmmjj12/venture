@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.29 05:46 UTC",
+  "updated": "2026.12.30 04:47 UTC",
   "total": 15,
   "contests": [
     {
@@ -49,16 +49,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112768",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전SPECIAL",
-      "organization": "한국벤처투자",
-      "category": "AI/머신러닝",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112682",
       "deadline": null,
       "days_left": null
     },
@@ -143,12 +133,22 @@
       "days_left": null
     },
     {
-      "title": "[2027 남이섬세계책나라축제] 국제 어린이 미술 공모전신규",
-      "organization": "세계책나라축제위원회(남이섬)",
+      "title": "[EASTPAK] EASTPAK PACKERS 모집신규",
+      "organization": "이스트팩",
       "category": "기타IT",
       "source_site": "wevity",
       "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113134",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113153",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "마포구학교밖청소년지원센터 정서멘토링 온기종기 6기 멘토 모집신규",
+      "organization": "마포구학교밖청소년지원센터",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113152",
       "deadline": null,
       "days_left": null
     }
