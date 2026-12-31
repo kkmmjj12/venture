@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.30 04:47 UTC",
+  "updated": "2026.12.31 04:52 UTC",
   "total": 15,
   "contests": [
     {
@@ -53,6 +53,16 @@
       "days_left": null
     },
     {
+      "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전SPECIAL",
+      "organization": "개똥이네 놀이터",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112687",
+      "deadline": null,
+      "days_left": null
+    },
+    {
       "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AISPECIALIDEA",
       "organization": "뉴테이크",
       "category": "AI/머신러닝",
@@ -69,6 +79,16 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112588",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "2027 협성장학생 선발SPECIAL",
+      "organization": "(재)협성문화재단",
+      "category": "기타IT",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112523",
       "deadline": null,
       "days_left": null
     },
@@ -129,26 +149,6 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109996",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "[EASTPAK] EASTPAK PACKERS 모집신규",
-      "organization": "이스트팩",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113153",
-      "deadline": null,
-      "days_left": null
-    },
-    {
-      "title": "마포구학교밖청소년지원센터 정서멘토링 온기종기 6기 멘토 모집신규",
-      "organization": "마포구학교밖청소년지원센터",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113152",
       "deadline": null,
       "days_left": null
     }
