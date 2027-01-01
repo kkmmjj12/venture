@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.31 04:52 UTC",
+  "updated": "2027.01.01 05:11 UTC",
   "total": 15,
   "contests": [
     {
@@ -73,16 +73,6 @@
       "days_left": null
     },
     {
-      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요SPECIALIDEA",
-      "organization": "창업천재단 주식회사",
-      "category": "기타IT",
-      "source_site": "wevity",
-      "source_label": "위비티",
-      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=112588",
-      "deadline": null,
-      "days_left": null
-    },
-    {
       "title": "2027 협성장학생 선발SPECIAL",
       "organization": "(재)협성문화재단",
       "category": "기타IT",
@@ -149,6 +139,16 @@
       "source_site": "wevity",
       "source_label": "위비티",
       "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=109996",
+      "deadline": null,
+      "days_left": null
+    },
+    {
+      "title": "제1회 AI 아트시티 경연 - AI 음악, 그림, 영상, 실사 이미지 공모신규",
+      "organization": "AI 아트시티 (개인 운영)",
+      "category": "AI/머신러닝",
+      "source_site": "wevity",
+      "source_label": "위비티",
+      "url": "https://www.wevity.com?c=find&s=1&gbn=view&gp=1&ix=113191",
       "deadline": null,
       "days_left": null
     }
